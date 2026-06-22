@@ -40,15 +40,19 @@ color: white;
    
 
 }
-.border{
-   backdrop-filter: blur(5px);
--webkit-backdrop-filter: blur(5px);
-border: 1px solid rgba(255, 255, 255, 0.3);
-width: 80vh;
-height: 50vh;
-   display: flex;
+.border {
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+    border: 1px solid rgba(255,255,255,0.3);
+
+    width: 80%;
+    max-width: 500px;
+    min-height: 50vh;
+
+    display: flex;
     justify-content: center;
     align-items: center;
     flex-direction: column;
-    border-radius:20px ;
+
+    border-radius: 20px;
 }

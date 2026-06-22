@@ -53,6 +53,27 @@ color: white;
     justify-content: center;
     align-items: center;
     flex-direction: column;
+}
+@media (max-width: 600px) {
 
+    .border {
+        width: 90%;
+        height: auto;
+        padding: 30px 15px;
+    }
+
+    .Card {
+        padding: 20px;
+    }
+
+    .border h1 {
+        font-size: 25px;
+    }
+
+    .border p {
+        text-align: center;
+        font-size: 15px;
+    }
+}
     border-radius: 20px;
 }
